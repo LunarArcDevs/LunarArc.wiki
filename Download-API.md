@@ -1,0 +1,1 @@
+The download API is available at https://jitpack.io.
