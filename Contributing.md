@@ -36,7 +36,7 @@ Clone this project and import it into a Java IDE.
 ## Reminder to upgrade the Minecraft version
 Following steps:
 - Update Minecraft and mod-loader versions in `build.gradle`.
-- Change the Bukkit version in `lunararc-common/build.gradle`.
+- Update Paper/Bukkit and core project dependencies in `gradle/libs.versions.toml`.
 - Check the upstream commits, all from PaperMC, MinecraftForge, NeoForged, FabricMC and QuiltMC.
 - Update resource files, including `async-catcher.json`, `lunararc.accesswidener` (don’t forget to remove the duplicate entries in AW).
 
